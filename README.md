@@ -30,6 +30,8 @@ Benvenuto nella base ufficiale di **LaravelPizza.com**: qui costruiamo un ecosis
 >
 > **Obiettivo dichiarato:** diventare il riferimento per chi vuole lanciare un Laravel Meetup "chiavi in mano", con codice riusabile ovunque.
 
+**Manuale utente** (partecipanti e organizzatori): [docs/user-manual.md](docs/user-manual.md)
+
 ---
 
 ## 🚀 Stack Tecnologico
